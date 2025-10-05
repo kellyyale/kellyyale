@@ -11,7 +11,14 @@ As Founder of **Octo Strategies** and creator of **Motivator CRM**, I specialize
 - Influencer & Community Ecosystems  
 
 ### 🌟 Featured Repositories  
-*(coming soon)*  
+### 🌟 Featured Repositories  
+- [Octo Strategies Framework](https://github.com/kellyyale/octo-strategies-framework)  
+- [Motivator CRM Archive](https://github.com/kellyyale/motivator-crm-archive)  
+- [Intent Marketing Growth Systems](https://github.com/kellyyale/intent-marketing-growth-systems)  
+- [Palestra Brand Lab](https://github.com/kellyyale/palestra-brand-lab)  
+- [Minds of Mortgage](https://github.com/kellyyale/minds-of-mortgage)  
+- [Marketing Automation Blueprints](https://github.com/kellyyale/marketing-automation-blueprints)
+
 
 ### 🌐 Connect  
 [LinkedIn](https://linkedin.com/in/kellyyale) | [Podcast](https://mindsofmortgage.com) | [Website](https://octostrategies.com)
